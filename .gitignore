@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ISA Project Specific
+simulation_videos/
+isa_rl_logs/
+isa_rl_models/
+isa_training_logs/
+training_output/
+wandb/
+
+# Large Info
+*.csv
+*.zip
+!final_model.zip
+
+# Archive
+archive/
+
+# IDE
+.vscode/
+.idea/
